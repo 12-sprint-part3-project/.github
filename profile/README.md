@@ -117,7 +117,7 @@
 
 ## 🔗 Links
 
-- 📖 Storybook: [Storybook](https://6a20e5e80c54f49e7e40f7f1-jpbakefftj.chromatic.com/?path=/docs/ui-button--docs&globals=backgrounds.value:dark)
+- 📖 Storybook: [Storybook](https://6a20e5e80c54f49e7e40f7f1-luvlfpgqmd.chromatic.com/)
 - 📡 API Docs: [Swagger](https://one2-myfavoritephoto-3nergy-be.onrender.com/api-docs)
 - 🗄️ ERD: [ERD](https://dbdiagram.io/d/3NERGY-6a1d1ddef15b4b045241aa29)
 - 📝 Project Docs: [Notion](https://app.notion.com/p/3NERGY-358f2145fdcf808ca5d2f5b6763a8d24)
